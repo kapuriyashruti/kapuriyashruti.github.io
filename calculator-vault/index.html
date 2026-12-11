@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculator Vault: Hide Photos</title>
+<meta name="description" content="A working calculator on the outside, a private encrypted vault for your photos, videos, notes and passwords on the inside.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #F4F5F9;
+  --card: #FFFFFF;
+  --text: #0E1525;
+  --muted: #4B5466;
+  --line: #E2E5EE;
+  --accent: #3730A3;
+  --accent-2: #C2410C;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0E1525;
+    --card: #161D31;
+    --text: #F2F4F8;
+    --muted: #A9B1C3;
+    --line: #2E3650;
+    --accent: #A5B4FC;
+    --accent-2: #FDBA74;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0E1525;
+  --card: #161D31;
+  --text: #F2F4F8;
+  --muted: #A9B1C3;
+  --line: #2E3650;
+  --accent: #A5B4FC;
+  --accent-2: #FDBA74;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Plus Jakarta Sans', -apple-system, system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+}
+main { max-width: 760px; margin: 0 auto; padding: 48px 16px 72px; }
+header { margin-bottom: 32px; }
+.app { font-weight: 600; color: var(--accent); letter-spacing: .02em; }
+h1 { font-size: clamp(30px, 6vw, 42px); line-height: 1.15; margin: 6px 0 10px; font-weight: 800; }
+.date { color: var(--muted); margin: 0; }
+.summary {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 20px 24px;
+  margin: 0 0 36px;
+}
+.summary h2 { margin-top: 0; }
+.summary ul { margin: 0; padding-left: 20px; }
+h2 { font-size: 22px; font-weight: 800; margin: 40px 0 10px; }
+h3 { font-size: 17px; font-weight: 600; margin: 24px 0 6px; }
+p, li { color: var(--text); }
+li + li { margin-top: 6px; }
+.muted { color: var(--muted); }
+a { color: var(--accent); text-underline-offset: 3px; }
+table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; }
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+tr:last-child td { border-bottom: none; }
+th { font-weight: 600; color: var(--muted); font-size: 13px; text-transform: uppercase; letter-spacing: .04em; }
+footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+.hero{display:flex;gap:20px;align-items:center;margin-bottom:28px}.hero img{width:96px;height:96px;border-radius:22px}.links a{margin-right:14px}
+</style>
+</head>
+<body>
+<main>
+<div class="app"><a href="https://kapuriyashruti.github.io/calculator-vault/">Calculator Vault: Hide Photos</a></div>
+<div class="hero">
+  <img src="icon.png" alt="Calculator Vault app icon">
+  <div>
+    <h1>Calculator Vault: Hide Photos</h1>
+    <p class="date">A working calculator on the outside, a private encrypted vault for your photos, videos, notes and passwords on the inside.</p>
+  </div>
+</div>
+
+<section class="summary">
+  <h2>What you can do</h2>
+  <ul>
+    <li><strong>Hidden behind a calculator:</strong> the app works as a real calculator. Type your PIN and press = to open the vault.</li>
+    <li><strong>Private photos and videos:</strong> move them into the vault and, if you like, delete the originals from your library.</li>
+    <li><strong>Audio and documents:</strong> record voice notes straight into the vault and import files and PDFs.</li>
+    <li><strong>Passwords, notes and contacts:</strong> keep logins, private notes and contacts in one locked place, with a strong-password generator.</li>
+    <li><strong>To-do with reminders:</strong> private tasks with optional reminders.</li>
+    <li><strong>Apps lock:</strong> lock apps like WhatsApp or Instagram with Screen Time. Unlock them with your vault password.</li>
+    <li><strong>Many ways to lock:</strong> calculator PIN, Face ID or Touch ID, PIN pad, pattern or passcode.</li>
+    <li><strong>Intruder selfie:</strong> silently takes a photo of anyone who enters the wrong password.</li>
+    <li><strong>Panic switch:</strong> flick, shake, turn the phone face down or cover the screen to close the vault and open another app.</li>
+    <li><strong>Disguise mode:</strong> show a fake "app stopped" error until you double-tap it the secret way.</li>
+    <li><strong>Themes:</strong> dark, light or system appearance with six accent colours.</li>
+  </ul>
+</section>
+
+<h2>Private by design</h2>
+<p>Everything you hide is encrypted with AES-256 and stays on your iPhone. No account, no ads, no tracking, and nothing is uploaded to us.</p>
+
+<p class="links"><a href="support/">Support</a> <a href="privacy/">Privacy Policy</a> <a href="terms/">Terms of Use</a></p>
+<footer>Calculator Vault: Hide Photos · <a href="https://kapuriyashruti.github.io/calculator-vault/support/">Support</a> · <a href="https://kapuriyashruti.github.io/calculator-vault/privacy/">Privacy Policy</a> · <a href="https://kapuriyashruti.github.io/calculator-vault/terms/">Terms of Use</a></footer>
+</main>
+</body>
+</html>
